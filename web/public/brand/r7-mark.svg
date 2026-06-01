@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="96" y1="128" x2="416" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF"/>
+      <stop offset="0.55" stop-color="#2A7BFF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(220)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.55  0 0 0 0 1  0 0 0 0.45 0" result="c"/>
+      <feMerge>
+        <feMergeNode in="c"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="#0B0E14"/>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#g2)"/>
+  <rect x="27" y="27" width="458" height="458" rx="114" stroke="url(#g1)" stroke-width="6" opacity="0.65"/>
+  <g opacity="0.25">
+    <path d="M120 150H392" stroke="#2A7BFF" stroke-width="1"/>
+    <path d="M120 208H392" stroke="#2A7BFF" stroke-width="1" opacity="0.7"/>
+    <path d="M120 266H392" stroke="#2A7BFF" stroke-width="1" opacity="0.55"/>
+    <path d="M120 324H392" stroke="#2A7BFF" stroke-width="1" opacity="0.4"/>
+    <path d="M164 130V382" stroke="#00E5FF" stroke-width="1" opacity="0.25"/>
+    <path d="M256 130V382" stroke="#00E5FF" stroke-width="1" opacity="0.25"/>
+    <path d="M348 130V382" stroke="#00E5FF" stroke-width="1" opacity="0.25"/>
+  </g>
+  <g filter="url(#glow)">
+    <path d="M144 168C144 154.745 154.745 144 168 144H262C304.026 144 338 177.974 338 220C338 252.651 317.265 280.458 288.24 291.349L336 344H276.5L235.5 298H204V344H144V168ZM204 190V252H258C275.673 252 290 237.673 290 220C290 202.327 275.673 190 258 190H204Z" fill="url(#g1)"/>
+    <path d="M360 144H432L308 368H236L360 144Z" fill="#EDEFF6"/>
+  </g>
+</svg>

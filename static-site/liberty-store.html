@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="واجهة متجر عربية متجاوبة مستلهمة من بنية متاجر سلة، مع سلايدر وعروض وأقسام ومنتجات وتقييمات، محسّنة للأداء وسهلة التصفح."
+    />
+    <meta name="theme-color" content="#070a12" />
+    <title>R7 STORE | صفحة متجر (نموذج)</title>
+    <link rel="preload" href="styles/main.css" as="style" />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">تخطي إلى المحتوى</a>
+
+    <header class="topbar salla-topbar">
+      <div class="container">
+        <div class="salla-topbar-inner">
+          <a class="brand" href="liberty-store.html" aria-label="R7 STORE">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>R7 STORE</span>
+          </a>
+
+          <div class="salla-search">
+            <label class="sr-only" for="q">ادخل كلمة البحث</label>
+            <input id="q" name="q" type="search" placeholder="ادخل كلمة البحث" autocomplete="off" />
+          </div>
+
+          <nav class="salla-links" aria-label="أقسام المتجر">
+            <a href="#offers">تخفيضات</a>
+            <a href="#discord">قسم الدسكورد</a>
+            <a href="#subscriptions">قسم الاشتراكات</a>
+            <a href="#fivem">قسم فايف ام</a>
+          </nav>
+
+          <div class="nav-actions">
+            <a class="icon-btn" href="#account" aria-label="حسابي">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M20 21a8 8 0 1 0-16 0"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+            </a>
+            <a class="icon-btn" href="#cart" aria-label="السلة">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M6 7h15l-1.5 9h-11L6 7Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6 7 5 3H2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
+                  fill="currentColor"
+                />
+                <path
+                  d="M18 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+            <span class="tag" data-cart-count aria-label="عدد العناصر في السلة: 0">0</span>
+
+            <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <nav class="mobile-nav" id="mobileNav" aria-label="قائمة الهاتف" aria-hidden="true">
+          <a href="#offers">تخفيضات</a>
+          <a href="#discord">قسم الدسكورد</a>
+          <a href="#subscriptions">قسم الاشتراكات</a>
+          <a href="#fivem">قسم فايف ام</a>
+          <a href="#reviews">آراء العملاء</a>
+          <a href="#support">خدمة العملاء</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="salla-hero">
+        <div class="container">
+          <div class="salla-hero-grid">
+            <div class="salla-hero-slider" aria-label="عروض المتجر">
+              <div class="salla-slider-track" data-slider-track>
+                <article class="salla-slide is-active" aria-label="عرض 1" data-slide>
+                  <div class="salla-slide-bg salla-slide-bg-1" aria-hidden="true"></div>
+                  <div class="salla-slide-content">
+                    <div class="kicker"><span aria-hidden="true">⚡</span><span>تسليم فوري ومضمون</span></div>
+                    <h1 class="salla-title">واجهة متجر حديثة… بتجربة سريعة</h1>
+                    <p class="subhead">نموذج مستقل مستوحى من بنية متاجر سلة مع تحسينات للأداء وإتاحة الاستخدام.</p>
+                    <div class="salla-cta">
+                      <a class="btn btn-primary" href="#discord">استعرض المنتجات</a>
+                      <a class="btn btn-secondary" href="#reviews">آراء العملاء</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="salla-slide" aria-label="عرض 2" data-slide>
+                  <div class="salla-slide-bg salla-slide-bg-2" aria-hidden="true"></div>
+                  <div class="salla-slide-content">
+                    <div class="kicker"><span aria-hidden="true">🛡️</span><span>حماية ووضوح</span></div>
+                    <h2 class="salla-title">تنقل بسيط. بحث سريع. تفاصيل واضحة.</h2>
+                    <p class="subhead">واجهة تدعم الهاتف والتابلت والكمبيوتر مع حركات خفيفة بدون تأخير.</p>
+                    <div class="salla-cta">
+                      <a class="btn btn-primary" href="#offers">التخفيضات</a>
+                      <a class="btn btn-secondary" href="#support">تواصل معنا</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="salla-slider-controls">
+                <button class="icon-btn" type="button" data-slider-prev aria-label="السابق">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M15 18 9 12l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <button class="icon-btn" type="button" data-slider-next aria-label="التالي">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <div class="salla-dots" role="tablist" aria-label="نقاط السلايدر">
+                  <button class="salla-dot is-active" type="button" data-slider-dot="0" aria-label="عرض 1" aria-selected="true"></button>
+                  <button class="salla-dot" type="button" data-slider-dot="1" aria-label="عرض 2" aria-selected="false"></button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="salla-hero-side" aria-label="مميزات سريعة">
+              <div class="card">
+                <div class="card-pad">
+                  <div class="salla-side-title">مميزات المتجر</div>
+                  <div class="salla-side-list">
+                    <div class="salla-side-item">
+                      <strong>بحث فوري</strong>
+                      <span>نتائج مباشرة بدون تحديث الصفحة</span>
+                    </div>
+                    <div class="salla-side-item">
+                      <strong>مفضلة وسلة</strong>
+                      <span>تخزين محلي بدون تسجيل</span>
+                    </div>
+                    <div class="salla-side-item">
+                      <strong>متجاوب</strong>
+                      <span>تجربة ممتازة على كل الأجهزة</span>
+                    </div>
+                  </div>
+                  <a class="btn btn-secondary" style="margin-top: 14px; width: 100%;" href="#support">اطلب مساعدة</a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="offers">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="h2">الأقسام</h2>
+              <p class="subhead">اختصار الأقسام لتقليل النقرات والوصول أسرع للمحتوى.</p>
+            </div>
+          </div>
+
+          <div class="salla-chips" data-category-chips>
+            <button class="salla-chip is-active" type="button" data-chip="all">الكل</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="discord">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="h2">منتجات المتجر</h2>
+              <p class="subhead">بطاقات منتجات مع “إضافة للسلة” و”مفضلة” وحالات توفر واضحة.</p>
+            </div>
+            <div class="salla-actions">
+              <button class="btn btn-secondary" type="button" data-scroll-left>السابق</button>
+              <button class="btn btn-secondary" type="button" data-scroll-right>التالي</button>
+            </div>
+          </div>
+
+          <div class="salla-carousel" aria-label="منتجات" data-carousel>
+            <div class="salla-carousel-track" data-products-track>
+              <div class="salla-skeleton" aria-hidden="true"></div>
+              <div class="salla-skeleton" aria-hidden="true"></div>
+              <div class="salla-skeleton" aria-hidden="true"></div>
+              <div class="salla-skeleton" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <p class="hint" id="productsStatus" aria-live="polite" style="margin-top: 12px;"></p>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="h2">آراء العملاء</h2>
+              <p class="subhead">نماذج تقييمات مع بطاقات مرنة وتحريك لطيف عند التمرير.</p>
+            </div>
+          </div>
+
+          <div class="salla-reviews">
+            <article class="salla-review">
+              <div class="salla-avatar" aria-hidden="true">أ</div>
+              <div>
+                <div class="salla-review-name">أحمد</div>
+                <div class="salla-review-text">الخدمة سريعة والتسليم كان فوري. واجهة سهلة ومريحة.</div>
+              </div>
+            </article>
+            <article class="salla-review">
+              <div class="salla-avatar" aria-hidden="true">س</div>
+              <div>
+                <div class="salla-review-name">سالم</div>
+                <div class="salla-review-text">الدعم ممتاز والطلب وصل بدون مشاكل. أنصح.</div>
+              </div>
+            </article>
+            <article class="salla-review">
+              <div class="salla-avatar" aria-hidden="true">م</div>
+              <div>
+                <div class="salla-review-name">محمد</div>
+                <div class="salla-review-text">تصميم نظيف وسريع جدًا على الجوال.</div>
+              </div>
+            </article>
+            <article class="salla-review">
+              <div class="salla-avatar" aria-hidden="true">ل</div>
+              <div>
+                <div class="salla-review-name">ليلى</div>
+                <div class="salla-review-text">تجربة شراء واضحة، وحالات نفاد الكمية ظاهرة.</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="support">
+        <div class="container">
+          <div class="card">
+            <div class="card-pad salla-support">
+              <div>
+                <h2 class="h2" style="margin-bottom: 6px;">خدمة العملاء</h2>
+                <p class="subhead">تواصل معنا في أي وقت. (زر واتساب/دسكورد جاهز)</p>
+                <div class="salla-support-stats">
+                  <div class="salla-stat"><strong>1,500+</strong><span>عميل تم خدمته</span></div>
+                  <div class="salla-stat"><strong>تسليم فوري</strong><span>في وقت قياسي</span></div>
+                </div>
+              </div>
+              <div class="salla-support-cta">
+                <a class="btn btn-primary" href="contact.html">راسلنا</a>
+                <a class="btn btn-secondary" href="#discord">اذهب للمنتجات</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom: 10px;">
+              <span class="brand-mark" aria-hidden="true"></span>
+              <span>R7 STORE</span>
+            </div>
+            <p class="fineprint">صفحة نموذج مستقلة بتصميم عربي متجاوب وبنية متجر حديثة.</p>
+            <div class="salla-payments" aria-label="طرق الدفع">
+              <span class="salla-pay">mada</span>
+              <span class="salla-pay">visa</span>
+              <span class="salla-pay">stc pay</span>
+              <span class="salla-pay">apple pay</span>
+            </div>
+          </div>
+          <div>
+            <div style="font-weight: 800; margin-bottom: 10px;">روابط مهمة</div>
+            <div style="display:grid; gap: 8px;">
+              <a href="about.html">من نحن</a>
+              <a href="privacy.html">سياسة الاستخدام والخصوصية</a>
+              <a href="faq.html">الأسئلة الشائعة</a>
+            </div>
+          </div>
+          <div>
+            <div style="font-weight: 800; margin-bottom: 10px;">تواصل معنا</div>
+            <div class="fineprint" style="display:grid; gap: 8px;">
+              <a href="#" aria-label="instagram">instagram</a>
+              <a href="tel:+966000000000">+966000000000</a>
+              <div>© <span data-year>2026</span> R7 STORE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a class="salla-float" href="https://wa.me/966000000000" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">
+      <span>WhatsApp</span>
+    </a>
+
+    <div aria-live="polite" class="sr-only" data-live></div>
+    <script type="module" src="scripts/app.js"></script>
+    <script type="module" src="scripts/liberty-store.js"></script>
+  </body>
+</html>
+

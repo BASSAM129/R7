@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050812;
+  --surface: rgba(13, 18, 32, 0.72);
+  --surface-2: rgba(10, 14, 26, 0.85);
+  --surface-3: rgba(255, 255, 255, 0.06);
+  --foreground: rgba(250, 251, 255, 0.96);
+  --muted: rgba(210, 215, 235, 0.68);
+  --border: rgba(255, 255, 255, 0.12);
+  --accent: #31f0ff;
+  --accent-2: #2a7bff;
+  --accent-3: #b06cff;
+  --ring: rgba(49, 240, 255, 0.5);
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 10px 24px rgba(0, 0, 0, 0.22);
+  --radius: 18px;
+  --radius-lg: 26px;
+  --font-geist-sans: ui-sans-serif, system-ui, "Segoe UI", Tahoma, "Noto Sans Arabic", "Noto Naskh Arabic", sans-serif;
+  --font-geist-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    text-rendering: geometricPrecision;
+  }
+
+  body {
+    background:
+      radial-gradient(1400px 700px at 20% 10%, rgba(49, 240, 255, 0.12), transparent 55%),
+      radial-gradient(1000px 700px at 80% 20%, rgba(176, 108, 255, 0.12), transparent 55%),
+      radial-gradient(900px 700px at 50% 85%, rgba(42, 123, 255, 0.10), transparent 55%),
+      linear-gradient(180deg, #050812 0%, #05070d 100%);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  @keyframes r7-line {
+    0% {
+      background-position: 0% 50%;
+    }
+    100% {
+      background-position: 200% 50%;
+    }
+  }
+
+  .r7-animated-line {
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      var(--accent),
+      var(--accent-2),
+      var(--accent-3),
+      transparent
+    );
+    background-size: 200% 100%;
+    animation: r7-line 2.2s linear infinite;
+  }
+
+  input,
+  textarea,
+  button,
+  select {
+    font: inherit;
+  }
+}

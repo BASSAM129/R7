@@ -1,0 +1,27 @@
+<svg width="1600" height="400" viewBox="0 0 1600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070A10"/>
+      <stop offset="0.5" stop-color="#0B0E14"/>
+      <stop offset="1" stop-color="#05070D"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="500" y1="60" x2="1120" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF"/>
+      <stop offset="0.55" stop-color="#2A7BFF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="noise" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.35  0 0 0 0 0.6  0 0 0 0.18 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="400" fill="url(#bg)"/>
+  <rect width="1600" height="400" filter="url(#noise)" opacity="0.32"/>
+  <rect width="1600" height="2" fill="url(#neon)" opacity="0.75"/>
+  <path d="M200 310C420 220 560 170 760 120C990 65 1190 60 1400 90" stroke="url(#neon)" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M240 250C450 170 610 120 790 85C1010 35 1240 40 1460 70" stroke="url(#neon)" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+  <g opacity="0.9">
+    <path d="M690 110H830L738 276H598L690 110Z" fill="#EDEFF6" opacity="0.95"/>
+    <path d="M640 124C640 112.954 648.954 104 660 104H734C768.689 104 796.8 132.111 796.8 166.8C796.8 193.54 779.858 216.319 756.58 225.239L795 270H746.2L713.8 231.2H690V270H640V124ZM690 142V200H732.6C747.199 200 759 188.199 759 173.6C759 159.001 747.199 147.2 732.6 147.2H690V142Z" fill="url(#neon)"/>
+  </g>
+</svg>
